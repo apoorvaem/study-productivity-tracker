@@ -1,4 +1,3 @@
-you | 3 hour(s) | high | 3/5
-Walking | 0.3 hour(s) | medium | 4/5
-fssds | 3.33333 hour(s) | low | 2/5
-job application | 2 hour(s) | high | 4/5
+CSC 305 Assignment 1 | 3 hour(s) | medium | 4/5
+MATH 202 Midterm 2 Preparation | 1.5 hour(s) | high | 5/5
+ANTH 100 Syllabus Review | 0.25 hour(s) | low | 2/5
